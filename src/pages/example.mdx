@@ -1,0 +1,12 @@
+---
+title: MDX with a client component
+---
+
+
+# MDX with a client component
+
+This page imports a React component from outside the MDX file and hydrates it in the browser.
+
+<Counter client:load start={3} />
+import Counter from '../components/Counter.jsx';
+
